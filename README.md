@@ -63,7 +63,7 @@ Random seeds are fixed (`SEED = 42`), so results are reproducible.
 | Student | ID | Responsibility |
 |---|---|---|
 | Sadeen Abdelalrahman | 202311425 | Phase 1 – data preparation and EDA |
-| Maram Elian | 202312294 | Phase 2 – machine learning and ANN models |
+| Maram Ellain | 202312294 | Phase 2 – machine learning and ANN models |
 | Haton Jehad | 202312158 | Phase 3 – evaluation, comparison, final report |
 
 ## Dataset
