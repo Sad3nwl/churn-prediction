@@ -33,17 +33,17 @@ Customer churn means a customer stops using a company's service. This project pr
 
 Run the notebooks in order: Phase 1 → Phase 2 → Phase 3.
 
-## Key results (test set, 1,409 customers)
+## Results
+Test-set results will be added after Phase 3 is completed.
+
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|
-| **Random Forest** | **0.761** | **0.534** | 0.781 | **0.634** | **0.845** |
-| ANN | 0.751 | 0.520 | 0.789 | 0.627 | 0.841 |
-| Decision Tree | 0.747 | 0.516 | 0.781 | 0.621 | 0.834 |
-| Logistic Regression | 0.738 | 0.504 | 0.786 | 0.614 | 0.842 |
+| Logistic Regression | – | – | – | – | – |
+| Decision Tree | – | – | – | – | – |
+| Random Forest | – | – | – | – | – |
+| ANN | – | – | – | – | – |
 
-Random Forest is the best overall model, but the differences between models are small (about 1–2 F1 points on a single split).
-
-**Main churn drivers:** short tenure, month-to-month contracts, fiber-optic internet, electronic-check payment, and no tech-support / online-security add-ons.
+**Best model:** to be determined in Phase 3.
 
 ## How to run
 **Google Colab:** open a notebook from GitHub (File → Open notebook → GitHub), and upload the required CSV when asked
