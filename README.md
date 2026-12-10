@@ -2,7 +2,6 @@
 
 Course project – **Applications of Machine and Deep Learning (1), 0135445**
 Faculty of Science & Information Technology, Al-Zaytoonah University of Jordan
-
 ## Overview
 Customer churn means a customer stops using a company's service. This project predicts whether a telecom customer will churn, using the **IBM Telco Customer Churn** dataset, and compares three classical machine-learning models with an Artificial Neural Network (ANN).
 
@@ -10,7 +9,6 @@ Customer churn means a customer stops using a company's service. This project pr
 - **Data:** 7,043 customers, 21 columns, ~26.5% churn (imbalanced)
 - **Models:** Logistic Regression, Decision Tree, Random Forest, ANN (Keras)
 - **Metrics:** accuracy, precision, recall, F1-score, confusion matrix, ROC-AUC
-
 ## Repository structure
 ```
 ├── data/
