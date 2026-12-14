@@ -2,7 +2,7 @@
 
 ## Overview
 
-This folder contains the implementation and evaluation of the machine learning and deep learning models developed for the **Telco Customer Churn Prediction** project.
+This folder contains the implementation and evaluation of the machine learning and deep learning models developed for the **Telco Customer Churn Prediction** project
 
 The objective of this phase is to train and evaluate four classification models to predict whether a customer is likely to leave the telecommunications service.
 
