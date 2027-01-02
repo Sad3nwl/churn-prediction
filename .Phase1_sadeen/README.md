@@ -8,9 +8,7 @@
 ## My Contribution
 
 I was responsible for **Phase 1: understanding, cleaning, exploring, and preparing the dataset** for the customer churn prediction project. The goal of this phase was to turn the original Telco Customer Churn data into a reliable, model-ready dataset and identify patterns that may be associated with customer churn.
-
 ## Dataset
-
 The project uses the IBM Telco Customer Churn dataset.
 
 - **Original records:** 7,043 customers
